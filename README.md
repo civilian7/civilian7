@@ -12,8 +12,9 @@
 | [lumiStudio](https://github.com/civilian7/lumiStudio) | 델파이 호환 파스칼로 Windows 업무용 프로그램을 만드는 개발 환경. IDE와 명령줄 도구 `lumi`, 컴포넌트 라이브러리와 런타임.<br>*A development environment for Windows business applications in Delphi-compatible Pascal.* |
 | [MDStudio](https://github.com/civilian7/mdstudio) | Windows용 Markdown 편집기.<br>*A Markdown editor for Windows.* |
 | [lumiZip](https://github.com/civilian7/lumiSamples-lumiZip) | 빠르고 광고 없는 무료 압축 프로그램. ZIP, 7Z, RAR와 알집의 ALZ, EGG까지 풉니다.<br>*A fast, ad-free, free archiver for Windows.* |
+| [lumiLog](https://github.com/civilian7/lumiSamples-lumiLog) | 여러 프로그램이 파이프, UDP, 파일로 보내는 로그를 한 화면에 모아 보는 Windows용 로그 뷰어.<br>*A log viewer for Windows: logs sent by pipe, UDP and file in one window.* |
 
-네 프로젝트 모두 MIT 라이선스입니다.
+다섯 프로젝트 모두 MIT 라이선스입니다.
 
 ## 후원 · Sponsor
 
