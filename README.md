@@ -25,6 +25,6 @@
 
 ### 후원해 주신 분들 · Sponsors
 
-<!-- sponsors -->아직 후원자가 없습니다. 첫 후원자가 되어 주세요. · *No sponsors yet. Be the first.*<!-- sponsors -->
+<p><!-- sponsors -->아직 후원자가 없습니다. 첫 후원자가 되어 주세요. · <em>No sponsors yet. Be the first.</em><!-- sponsors --></p>
 
 고맙습니다. 이 목록은 하루에 한 번 자동으로 갱신됩니다.

@@ -25,7 +25,7 @@ jobs:
         with:
           token: ${{ secrets.SPONSORS_PAT }}
           file: README.md
-          fallback: '아직 후원자가 없습니다. 첫 후원자가 되어 주세요. · *No sponsors yet. Be the first.*'
+          fallback: '아직 후원자가 없습니다. 첫 후원자가 되어 주세요. · <em>No sponsors yet. Be the first.</em>'
 
       - name: Commit
         run: |
